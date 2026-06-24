@@ -1,0 +1,7 @@
+<html>
+<Body>
+<script>
+document.write("hello world!");
+</script>
+</body>
+</html>
